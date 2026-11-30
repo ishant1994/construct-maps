@@ -50,6 +50,8 @@ If a cluster is too small or network access fails, Construct Maps records the re
 
 ## Install
 
+Watch the 42-second [install video](https://ishant1994.github.io/construct-maps-demo/install/), or follow the steps below.
+
 **Claude (claude.ai and Cowork).** Download [construct-maps-claude.zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-claude.zip). In Claude, go to Customize > Plugins > Add > Upload plugin and select the zip.
 
 **ChatGPT.** Download [construct-maps-openai.zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip). In ChatGPT, go to Plugins > Add > Upload plugin archive and select the zip.
