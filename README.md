@@ -50,7 +50,9 @@ If a cluster is too small or network access fails, Construct Maps records the re
 
 ## Install
 
-**Claude (claude.ai and Cowork).** On this repository's GitHub page, choose Code, then Download ZIP. In Claude, go to Customize > Plugins > Add > Upload plugin and select the ZIP.
+**Claude (claude.ai and Cowork).** Download [construct-maps-claude.zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-claude.zip). In Claude, go to Customize > Plugins > Add > Upload plugin and select the zip.
+
+**ChatGPT.** Download [construct-maps-openai.zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip), then upload it in the Plugins tab.
 
 **Claude Code.** Clone the repository and start Claude Code with the plugin loaded. This loads it for that session.
 
@@ -58,8 +60,6 @@ If a cluster is too small or network access fails, Construct Maps records the re
 git clone https://github.com/ishant1994/construct-maps
 claude --plugin-dir ./construct-maps
 ```
-
-**ChatGPT.** Download [construct-maps-openai.zip](https://github.com/ishant1994/construct-maps/releases/latest/download/construct-maps-openai.zip), then upload it in the Plugins tab.
 
 ## Using it
 
